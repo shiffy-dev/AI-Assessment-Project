@@ -1,0 +1,35 @@
+{
+  "name": "ai-assessment-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "diff": "ts-node-esm src/diff/runsnapshotDiff.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shiffy-dev/AI-Assessment-Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/shiffy-dev/AI-Assessment-Project/issues"
+  },
+  "homepage": "https://github.com/shiffy-dev/AI-Assessment-Project#readme",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.4.2",
+    "fs-extra": "^11.3.4",
+    "openai": "^6.35.0",
+    "playwright": "^1.59.1"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "compliance-run-001",
+  "mode": "evaluation",
+  "documents": [
+    {
+      "document_id": "A",
+      "name": "Regulatory Policy",
+      "url": "https://example.com/regulatory",
+      "snapshot_file": "snapshots/A_v1.txt"
+    },
+    {
+      "document_id": "B",
+      "name": "Terms of Service",
+      "url": "https://example.com/terms",
+      "snapshot_file": "snapshots/B_v1.txt"
+    },
+    {
+      "document_id": "C",
+      "name": "Privacy Policy",
+      "url": "https://example.com/privacy",
+      "snapshot_file": "snapshots/C_v1.txt"
+    },
+    {
+      "document_id": "D",
+      "name": "Compliance Guidelines",
+      "url": "https://example.com/compliance",
+      "snapshot_file": "snapshots/D_v1.txt"
+    }
+  ]
+}
